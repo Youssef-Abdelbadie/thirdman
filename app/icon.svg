@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none">
+  <rect
+    x="1"
+    y="1"
+    width="34"
+    height="34"
+    rx="8"
+    fill="#0B0F19"
+    stroke="#00E5FF"
+    stroke-opacity="0.45"
+    stroke-width="1.5"
+  />
+  <path
+    d="M7.5 23.5L12.5 28.5M12.5 23.5L7.5 28.5"
+    stroke="#E2E8F0"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M14 23C14.8 14.5 18.2 11.2 21.5 10.6"
+    stroke="#00E5FF"
+    stroke-width="1.9"
+    stroke-linecap="round"
+  />
+  <polygon points="22.8,10.4 19.6,8.6 20.1,12.2" fill="#00E5FF" />
+  <circle
+    cx="27.2"
+    cy="10.4"
+    r="4.1"
+    stroke="#00E5FF"
+    stroke-width="2.2"
+    fill="#00E5FF"
+    fill-opacity="0.14"
+  />
+</svg>
